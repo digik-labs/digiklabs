@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Machku Monitor — Privacy Policy | Digik Labs</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 40px 20px;
+      line-height: 1.65;
+      color: #e2e8f0;
+      background: #090c10;
+    }
+    h1, h2 { color: #3ed8c4; }
+    a { color: #f4a261; }
+    .meta { color: #94a3b8; font-size: 0.9rem; margin-bottom: 24px; }
+  </style>
+</head>
+<body>
+  <h1>Machku Monitor — Privacy Policy</h1>
+  <p class="meta">Effective Date: December 19, 2026 · Developer: Digik Labs</p>
+
+  <h2>1. Overview & 100% Local-First Guarantee</h2>
+  <p>Machku Monitor ("we", "our", or "the App") turns a spare Android phone into a local-first AI baby cry monitor and nursery audio station. All audio capture, 250 Hz AC/fan filtering, and Google YAMNet TensorFlow Lite cry classification execute <strong>100% locally on your device</strong>.</p>
+
+  <h2>2. Microphone & Audio Data</h2>
+  <ul>
+    <li><strong>On-Device Processing Only:</strong> Microphone audio (`android.permission.RECORD_AUDIO`) is processed in real-time memory on your Nursery device to detect infant crying and stream directly over your local Wi-Fi network (`http://&lt;local-ip&gt;:8080/audio.wav`) to your paired Parent Receiver device.</li>
+    <li><strong>No Cloud Storage or Third-Party Uploads:</strong> We do not record, upload, or transmit your nursery audio to any cloud server or third party.</li>
+    <li><strong>User-Configured Webhooks:</strong> If you optionally configure your own Home Assistant, WLED, Telegram Bot, or `ntfy.sh` URL in Settings, alert notifications are sent directly from your device to the endpoint you specified.</li>
+  </ul>
+
+  <h2>3. Local Storage & Retention</h2>
+  <p>Device role preferences, theme settings, and optional baby care log entries are stored locally on your device (`SharedPreferences` and app-private storage). Uninstalling the app or clearing app storage permanently deletes all local data.</p>
+
+  <h2>4. No Ads & No Tracking</h2>
+  <p>Machku Monitor contains zero advertising SDKs, zero analytics trackers, and never sells or shares personal data.</p>
+
+  <h2>5. Contact Us</h2>
+  <p>If you have any questions about this Privacy Policy, please contact Digik Labs at <a href="mailto:digiklabs@gmail.com">digiklabs@gmail.com</a>.</p>
+</body>
+</html>
