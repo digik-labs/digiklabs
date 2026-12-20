@@ -21,27 +21,33 @@
 </head>
 <body>
   <h1>Machku Monitor — Privacy Policy</h1>
-  <p class="meta">Effective Date: December 19, 2026 (updated for v1.4.0) · Developer: Digik Labs</p>
+  <p class="meta">Effective Date: December 20, 2026 (updated for v1.6.0) · Developer: Digik Labs</p>
 
   <h2>1. Overview & 100% Local-First Guarantee</h2>
   <p>Machku Monitor ("we", "our", or "the App") turns a spare Android phone into a local-first AI baby cry monitor and nursery audio station. All audio capture, 250 Hz AC/fan filtering, and Google YAMNet TensorFlow Lite cry classification execute <strong>100% locally on your device</strong>.</p>
 
   <h2>2. Microphone & Audio Data</h2>
   <ul>
-    <li><strong>On-Device Processing Only:</strong> Microphone audio (`android.permission.RECORD_AUDIO`) is processed in real-time memory on your Nursery device to detect infant crying and stream directly over your local Wi-Fi network (`http://&lt;local-ip&gt;:8080/audio.wav`) to your paired Parent Receiver device.</li>
+    <li><strong>On-Device Processing Only:</strong> Microphone audio (`android.permission.RECORD_AUDIO`) is processed in real-time memory on your Nursery device to detect infant crying (and, in Wake-up mode, other baby sounds such as babbling or whimpering) and stream directly over your local Wi-Fi network (`http://&lt;local-ip&gt;:8080/audio.wav`) to your paired Parent Receiver device.</li>
     <li><strong>No Cloud Storage or Third-Party Uploads:</strong> We do not record, upload, or transmit your nursery audio to any cloud server or third party.</li>
     <li><strong>User-Configured Webhooks:</strong> If you optionally configure your own Home Assistant, WLED, Telegram Bot, or `ntfy.sh` URL in Settings, alert notifications are sent directly from your device to the endpoint you specified.</li>
     <li><strong>Pairing &amp; Local Access Protection:</strong> The Nursery device only streams audio and accepts commands from devices that hold its random pairing code (shown as a QR code on the Nursery device). You can reset the code at any time to disconnect every paired device.</li>
-    <li><strong>Optional Away-From-Home Alerts:</strong> Off by default. If you turn on "Away-from-home alerts" on the Nursery device, short alert messages (for example "Baby is crying (82%)", the Nursery phone model, and the active preset) are sent through the third-party <a href="https://ntfy.sh">ntfy.sh</a> push service on a randomly generated private channel so your paired Parent device can receive them over mobile data. No audio and no care-log data are ever included. ntfy.sh processes these messages under its own <a href="https://ntfy.sh/docs/privacy/">privacy policy</a> and keeps them only briefly. Turning the option off stops all such messages.</li>
+    <li><strong>Optional Away-From-Home Alerts:</strong> Off by default. If you turn on "Away-from-home alerts" on the Nursery device, short alert messages (for example "Baby is crying (82%)" or "Baby is stirring", the Nursery phone model, and the active preset) are sent through the third-party <a href="https://ntfy.sh">ntfy.sh</a> push service on a randomly generated private channel so your paired Parent device can receive them over mobile data. No audio and no care-log data are ever included. ntfy.sh processes these messages under its own <a href="https://ntfy.sh/docs/privacy/">privacy policy</a> and keeps them only briefly. Turning the option off stops all such messages.</li>
   </ul>
 
-  <h2>3. Local Storage & Retention</h2>
+  <h2>3. Camera (QR Pairing Only)</h2>
+  <ul>
+    <li><strong>Only to Scan the Pairing Code:</strong> The camera is used only on the Parent device, and only after you tap "Scan QR code" to pair it with the Nursery device. Machku never uses the camera on the Nursery device and never takes photos or records video.</li>
+    <li><strong>Processed on the Phone, Never Saved:</strong> The QR code is read by Google's code scanner (part of Google Play services, covered by Google's <a href="https://policies.google.com/privacy">privacy policy</a>) or, if that is unavailable, by Machku's built-in scanner, which asks for camera permission the first time. Camera images are processed on the phone, are not stored, and are never sent to Digik Labs or anyone else.</li>
+  </ul>
+
+  <h2>4. Local Storage & Retention</h2>
   <p>Device role preferences, theme settings, and optional baby care log entries are stored locally on your device (`SharedPreferences` and app-private storage). Uninstalling the app or clearing app storage permanently deletes all local data.</p>
 
-  <h2>4. No Ads & No Tracking</h2>
+  <h2>5. No Ads & No Tracking</h2>
   <p>Machku Monitor contains zero advertising SDKs, zero analytics trackers, and never sells or shares personal data.</p>
 
-  <h2>5. Contact Us</h2>
+  <h2>6. Contact Us</h2>
   <p>If you have any questions about this Privacy Policy, please contact Digik Labs at <a href="mailto:digiklabs@gmail.com">digiklabs@gmail.com</a>.</p>
 </body>
 </html>
