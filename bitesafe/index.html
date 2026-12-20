@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BiteSafe — Know What You Eat</title>
+    <meta name="description" content="BiteSafe scans packaged food barcodes to show a health score, additives of concern, allergens and nutrition — and reads labels with AI when a product isn't in the database. Free on Google Play.">
+    <meta name="keywords" content="food scanner, ingredient checker, nutrition score, health score, additive detector, barcode scanner, FMCG, India, Nutri-Score">
+    <meta property="og:title" content="BiteSafe — Know What You Eat">
+    <meta property="og:description" content="Scan any food product to instantly see its health score, hidden additives, allergens, and nutritional breakdown.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://digik-labs.github.io/digiklabs/bitesafe/">
+    <link rel="icon" type="image/png" href="icon-192.png">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #7C6FA0;
+            --primary-dark: #5E4F7A;
+            --primary-light: #9688B8;
+            --accent: #E8919A;
+            --surface: #F8F6FB;
+            --text: #2D2D3A;
+            --text-secondary: #6B6B7B;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            color: var(--text);
+            background: var(--surface);
+            line-height: 1.6;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 50%, var(--primary-light) 100%);
+            color: white;
+            padding: 80px 20px 60px;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 8px;
+            letter-spacing: -0.5px;
+        }
+        .hero .tagline {
+            font-size: 1.25rem;
+            opacity: 0.9;
+            margin-bottom: 32px;
+            font-weight: 400;
+        }
+        .hero .cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            background: white;
+            color: var(--primary-dark);
+            padding: 14px 32px;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: transform 0.2s, box-shadow 0.2s;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+        }
+        .cta:hover { transform: translateY(-2px); box-shadow: 0 6px 24px rgba(0,0,0,0.2); }
+        .cta img { height: 28px; }
+
+        .container { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+
+        .features {
+            padding: 64px 20px;
+            background: white;
+        }
+        .features h2 {
+            text-align: center;
+            font-size: 2rem;
+            font-weight: 800;
+            margin-bottom: 48px;
+            color: var(--primary-dark);
+        }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 32px;
+            max-width: 960px;
+            margin: 0 auto;
+        }
+        .feature-card {
+            background: var(--surface);
+            border-radius: 16px;
+            padding: 28px;
+            border: 1px solid #E8E4F0;
+        }
+        .feature-card .icon {
+            font-size: 2rem;
+            margin-bottom: 12px;
+        }
+        .feature-card h3 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: var(--primary-dark);
+        }
+        .feature-card p {
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+            line-height: 1.5;
+        }
+
+        .how-it-works {
+            padding: 64px 20px;
+            background: var(--surface);
+        }
+        .how-it-works h2 {
+            text-align: center;
+            font-size: 2rem;
+            font-weight: 800;
+            margin-bottom: 48px;
+            color: var(--primary-dark);
+        }
+        .steps {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .step {
+            text-align: center;
+            flex: 1;
+            min-width: 180px;
+        }
+        .step-number {
+            width: 48px; height: 48px;
+            border-radius: 50%;
+            background: var(--primary);
+            color: white;
+            font-weight: 800;
+            font-size: 1.3rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 16px;
+        }
+        .step h3 { font-size: 1rem; font-weight: 700; margin-bottom: 6px; }
+        .step p { font-size: 0.9rem; color: var(--text-secondary); }
+
+        .scoring {
+            padding: 64px 20px;
+            background: white;
+        }
+        .scoring h2 {
+            text-align: center;
+            font-size: 2rem;
+            font-weight: 800;
+            margin-bottom: 16px;
+            color: var(--primary-dark);
+        }
+        .scoring .subtitle {
+            text-align: center;
+            color: var(--text-secondary);
+            margin-bottom: 40px;
+            font-size: 1rem;
+        }
+        .scoring-items {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .scoring-item {
+            padding: 16px 20px;
+            background: var(--surface);
+            border-radius: 12px;
+            font-size: 0.95rem;
+            border-left: 4px solid var(--accent);
+        }
+        .scoring-item strong { color: var(--primary-dark); }
+
+        .privacy {
+            padding: 48px 20px;
+            background: var(--surface);
+            text-align: center;
+        }
+        .privacy h2 {
+            font-size: 1.5rem;
+            font-weight: 800;
+            margin-bottom: 12px;
+            color: var(--primary-dark);
+        }
+        .privacy p {
+            color: var(--text-secondary);
+            max-width: 600px;
+            margin: 0 auto 24px;
+            font-size: 0.95rem;
+        }
+        .privacy a {
+            color: var(--primary);
+            font-weight: 600;
+            text-decoration: none;
+        }
+        .privacy a:hover { text-decoration: underline; }
+
+        footer {
+            padding: 32px 20px;
+            text-align: center;
+            background: var(--primary-dark);
+            color: rgba(255,255,255,0.7);
+            font-size: 0.85rem;
+        }
+        footer a { color: rgba(255,255,255,0.9); text-decoration: none; }
+        footer a:hover { text-decoration: underline; }
+
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 2.2rem; }
+            .hero .tagline { font-size: 1rem; }
+            .features h2, .how-it-works h2, .scoring h2 { font-size: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <h1>BiteSafe</h1>
+        <p class="tagline">Scan. Know. Choose wisely.</p>
+        <p style="opacity:.85;margin:-16px 0 28px;font-size:1rem;">Made for Indian packaged food · English &amp; हिन्दी</p>
+        <a class="cta" href="https://play.google.com/store/apps/details?id=com.bitesafe.app&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dlanding" target="_blank">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 01-.61-.92V2.734a1 1 0 01.609-.92z" fill="#4285F4"/>
+                <path d="M17.148 8.652L14.5 11.3l-10.891-9.486L17.148 8.652z" fill="#EA4335"/>
+                <path d="M17.148 15.348L3.609 22.186l10.89-9.486 2.649 2.648z" fill="#34A853"/>
+                <path d="M20.85 10.578l-3.702 2.07-2.648-2.648 2.648-2.648 3.702 2.07c.58.325.58 1.131 0 1.456v-.3z" fill="#FBBC04"/>
+            </svg>
+            Get it on Google Play
+        </a>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <h2>What BiteSafe Does</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="icon">📊</div>
+                    <h3>Health Score (0–100)</h3>
+                    <p>Every product gets a transparent score based on Nutri-Score, NOVA classification, and UK FSA nutrient thresholds.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🧪</div>
+                    <h3>Additive Risk Alerts</h3>
+                    <p>Detects harmful additives, flavour enhancers, and artificial colours — and flags additives that are restricted or need warning labels in the EU, UK or US.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">📷</div>
+                    <h3>Snap the Label</h3>
+                    <p>Product not in the database? Photograph the label and AI (Google Gemini) reads the ingredients and nutrition table for you. Needs an internet connection.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">👨‍👩‍👧</div>
+                    <h3>Family Profiles</h3>
+                    <p>Set dietary preferences for each family member — vegetarian, diabetic, lactose intolerant, nut allergy — and get per-person verdicts.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🤖</div>
+                    <h3>AI Health Coach</h3>
+                    <p>Subscribers get personalised verdicts and follow-up answers powered by Gemini AI, based on the diets you set.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">⚖️</div>
+                    <h3>Compare Products</h3>
+                    <p>Side-by-side comparison of up to 3 products — nutrients, scores, and additives — so you can pick the healthier option.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="how-it-works">
+        <h2>How It Works</h2>
+        <div class="steps">
+            <div class="step">
+                <div class="step-number">1</div>
+                <h3>Scan</h3>
+                <p>Point your camera at a barcode, or photograph the label</p>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <h3>Analyze</h3>
+                <p>BiteSafe looks it up in Open Food Facts, or reads the label with AI</p>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <h3>Decide</h3>
+                <p>See the health score, issues, and positives — instantly</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="scoring">
+        <h2>Transparent Scoring</h2>
+        <p class="subtitle">Our methodology is fully open. Every score component is cited and explained.</p>
+        <div class="scoring-items">
+            <div class="scoring-item"><strong>Nutri-Score</strong> — official 2023 grade via Open Food Facts</div>
+            <div class="scoring-item"><strong>NOVA Group</strong> — Food processing classification</div>
+            <div class="scoring-item"><strong>UK FSA Traffic Light</strong> — Sugar, salt, fat thresholds</div>
+            <div class="scoring-item"><strong>Additive Database</strong> — EFSA, FSSAI and FDA references</div>
+            <div class="scoring-item"><strong>Hidden Sugar Detection</strong> — 30+ sugar aliases</div>
+            <div class="scoring-item"><strong>Dietary Preferences</strong> — Personalized for your needs</div>
+        </div>
+    </section>
+
+    <section class="privacy">
+        <h2>Your Privacy Matters</h2>
+        <p>No account needed. Your scans, favourites and family profiles stay on your phone. Label photos are read by Google Gemini and are not kept by BiteSafe. The app uses Google services for analytics, crash reports and ads — see the privacy policy for details.</p>
+        <a href="../policies/bitesafe/">Privacy Policy</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Digik Labs. Built in India.</p>
+        <p style="margin-top: 8px;">
+            <a href="mailto:digiklabs@gmail.com">Contact</a> &middot;
+            <a href="../policies/bitesafe/">Privacy</a> &middot;
+            <a href="https://play.google.com/store/apps/details?id=com.bitesafe.app&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dlanding">Google Play</a>
+        </p>
+    </footer>
+
+</body>
+</html>

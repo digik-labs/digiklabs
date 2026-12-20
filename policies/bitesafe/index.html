@@ -28,88 +28,71 @@
 <body>
 
 <h1>Privacy Policy</h1>
-<p class="date">Last updated: May 10, 2026</p>
+<p class="date">Last updated: December 20, 2026 (applies from app version 1.3.0)</p>
 
-<p><strong>BiteSafe</strong> ("the App") is a food product scanner developed by Digik Labs. Your privacy is important to us. This policy explains what data the App collects, how it is used, and your rights.</p>
+<p><strong>BiteSafe</strong> ("the App") is a packaged-food scanner developed by Digik Labs. This policy explains what data the App uses, where it goes, and the choices you have.</p>
 
-<h2>1. Data We Collect</h2>
-<p>BiteSafe is designed with a <strong>privacy-first approach</strong>:</p>
+<h2>1. Summary</h2>
 <ul>
-  <li><strong>No account required</strong> — the App works without sign-in or registration.</li>
-  <li><strong>No personal data collected</strong> — we do not ask for your name, email, phone number, or location.</li>
-  <li><strong>Camera access</strong> — used solely to scan product barcodes and photograph ingredient labels. Images are processed on-device and are never uploaded to any server.</li>
-  <li><strong>Photo library access</strong> — used only when you choose to pick a label image from your gallery. Images are not stored or transmitted.</li>
-  <li><strong>Internet access</strong> — used to fetch product data, display ads, and power AI features.</li>
+  <li><strong>No account.</strong> BiteSafe works without sign-in. We do not ask for your name, email, phone number or precise location.</li>
+  <li><strong>Your history stays on your phone.</strong> Scans, favourites, family profiles and your grocery list are stored only on your device.</li>
+  <li><strong>Some features send data to service providers</strong> (Google, RevenueCat, Open Food Facts) as described below. We do not sell your data.</li>
 </ul>
 
-<h2>2. Data Stored on Your Device</h2>
-<p>The following data is stored <strong>locally on your device only</strong> using SQLite:</p>
+<h2>2. Permissions</h2>
 <ul>
-  <li>Scan history (products you've scanned)</li>
-  <li>Favorite products</li>
-  <li>Family member profiles and dietary preferences</li>
-  <li>Grocery list items</li>
-  <li>Theme preference and language setting</li>
-  <li>Onboarding completion status</li>
-</ul>
-<p>This data <strong>never leaves your device</strong> and is not transmitted to us or any third party.</p>
-
-<h2>3. Third-Party Services</h2>
-<p>The App uses the following third-party services:</p>
-<ul>
-  <li><strong>Open Food Facts API</strong> — to retrieve product information when you scan a barcode. Only the barcode number is sent. No personal data is included. See <a href="https://world.openfoodfacts.org/privacy" target="_blank">Open Food Facts Privacy Policy</a>.</li>
-  <li><strong>Firebase Analytics</strong> — to understand app usage patterns (e.g., which features are used most, crash-free rates). Firebase Analytics collects anonymous usage data, device type, and app version. No personally identifiable information is collected. See <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy</a>.</li>
-  <li><strong>Firebase AI (Gemini)</strong> — if you use the AI Health Coach feature, your product's ingredient list and score are sent to Google's Gemini API via Firebase to generate insights. No personal data is included in these requests.</li>
-  <li><strong>Firebase App Check</strong> — verifies the App's authenticity to protect backend services from abuse. Does not collect personal data.</li>
-  <li><strong>Google AdMob</strong> — displays banner advertisements in the free version. AdMob may collect device identifiers and ad interaction data in accordance with <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>. Premium subscribers do not see ads.</li>
-  <li><strong>RevenueCat</strong> — manages in-app subscriptions. RevenueCat processes purchase data through Google Play Billing. See <a href="https://www.revenuecat.com/privacy" target="_blank">RevenueCat Privacy Policy</a>.</li>
-  <li><strong>Google ML Kit (on-device)</strong> — for text recognition (OCR) of ingredient labels. All processing happens on-device; no images are sent to any server.</li>
+  <li><strong>Camera</strong> — to scan barcodes, and to take a photo of a product label when you choose "Photograph the label". Barcode scanning happens on your device.</li>
+  <li><strong>Photos you pick</strong> — only the photo you choose from your gallery (a barcode image or a label) is opened. Label photos are sent for reading as described in section 4.</li>
+  <li><strong>Internet</strong> — to look up products, read labels with AI, show ads and process subscriptions.</li>
 </ul>
 
-<h2>4. Analytics Data</h2>
-<p>We use Firebase Analytics to collect <strong>anonymous, aggregated</strong> usage data including:</p>
+<h2>3. Data stored on your device</h2>
+<p>Stored locally in the App's private storage:</p>
 <ul>
-  <li>Number of scans performed</li>
-  <li>Features used (compare, share, favorites, AI insights)</li>
-  <li>Screen views and navigation patterns</li>
-  <li>App version and device type</li>
-  <li>Crash and error reports</li>
+  <li>Scan history and cached product information</li>
+  <li>Favourite products and your grocery list</li>
+  <li>Your dietary preferences and family member profiles</li>
+  <li>Settings (theme, language, onboarding status) and daily usage counters</li>
 </ul>
-<p>This data is <strong>not linked to any personal identity</strong>. We use it solely to improve the App. You can opt out of analytics by disabling "Usage & diagnostics" in your device's Google settings.</p>
+<p>This data is not uploaded to us. It is deleted when you clear the App's data or uninstall it.</p>
 
-<h2>5. Personal Information</h2>
-<p>BiteSafe does <strong>not</strong>:</p>
+<h2>4. Data sent to service providers</h2>
 <ul>
-  <li>Require account creation or login</li>
-  <li>Collect your name, email, phone number, or any personal identifiers</li>
-  <li>Track your location</li>
-  <li>Share or sell any data to third parties</li>
-  <li>Use fingerprinting or cross-app tracking</li>
+  <li><strong>Open Food Facts</strong> — when you scan or search, the barcode number or your search text is sent to the Open Food Facts database to fetch product information. See the <a href="https://world.openfoodfacts.org/privacy" target="_blank" rel="noopener">Open Food Facts privacy policy</a>.</li>
+  <li><strong>Google Gemini via Firebase AI Logic — label reading</strong> — when you choose "Photograph the label", the photo(s) you take or pick are sent to Google's Gemini AI to read the product name, ingredients and nutrition table. BiteSafe does not keep the photos; the text that is read is saved on your phone. You are asked before your first label read.</li>
+  <li><strong>Google Gemini via Firebase AI Logic — AI Insights</strong> (subscribers) — when you ask for an AI verdict or a follow-up answer, the product's data and the dietary preferences you have set (for example vegetarian, diabetic or nut allergy) are sent to Gemini so the answer can be personalised. Your questions are sent too.</li>
+  <li><strong>Firebase Analytics</strong> — usage events (for example which features are used, scan results including product barcodes and names, search terms and app language), device type, app version and a pseudonymous app-instance identifier. Approximate location may be derived from your IP address. Used to improve the App.</li>
+  <li><strong>Firebase Crashlytics</strong> — crash reports with stack traces, device model, OS version and a crash installation identifier, used to fix bugs.</li>
+  <li><strong>Firebase Remote Config, Installations and App Check</strong> — a Firebase installation ID, country/language settings and an app-integrity token, used to configure features and protect our AI services from abuse.</li>
+  <li><strong>Google AdMob</strong> (free version) — to show banner ads, the Google Mobile Ads SDK collects your IP address (which may be used to estimate general location), ad interactions, diagnostic information and device identifiers such as the Android advertising ID, and shares them with Google for advertising, analytics and fraud prevention. Users in the EEA, UK and Switzerland are asked for consent and can change it anytime in Settings → Privacy options. Premium subscribers do not see ads. See <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">how Google uses data from partner apps</a>.</li>
+  <li><strong>RevenueCat and Google Play Billing</strong> — if you subscribe, your purchase history and an anonymous app user ID are processed to unlock Premium. We never see your payment details. See the <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat privacy policy</a>.</li>
 </ul>
+<p>All of this data is sent over encrypted connections (HTTPS/TLS).</p>
 
-<h2>6. Children's Privacy</h2>
-<p>The App is not directed at children under 13. We do not knowingly collect any personal information from children.</p>
-
-<h2>7. In-App Purchases</h2>
-<p>BiteSafe offers optional premium subscriptions managed through Google Play Billing and RevenueCat. We do not collect or store any payment information directly. All transactions are processed by Google Play.</p>
-
-<h2>8. Data Deletion</h2>
-<p>Since all user data is stored locally on your device, you can delete it at any time by:</p>
+<h2>5. Your choices</h2>
 <ul>
-  <li>Clearing the App's data in your device settings (Settings → Apps → BiteSafe → Clear Data)</li>
-  <li>Uninstalling the App</li>
+  <li>Label reading and AI Insights only run when you tap them.</li>
+  <li>You can reset or turn off your advertising ID in Android Settings → Privacy → Ads, and change ad consent in the App's Settings (where required).</li>
+  <li>You can stop all data collection by uninstalling the App.</li>
 </ul>
-<p>For more details, see our <a href="deletion.html">Data Deletion Instructions</a>.</p>
 
-<h2>9. Changes to This Policy</h2>
-<p>We may update this privacy policy from time to time. Any changes will be reflected on this page with an updated date.</p>
+<h2>6. Children</h2>
+<p>The App is not directed at children under 13 and we do not knowingly collect personal information from children.</p>
+
+<h2>7. Data deletion</h2>
+<p>On-device data: clear the App's storage (Settings → Apps → BiteSafe → Storage → Clear storage) or uninstall the App. For data held by our service providers, see the <a href="deletion.html">Data Deletion page</a> or email us.</p>
+
+<h2>8. Health information</h2>
+<p>BiteSafe gives general food information for educational purposes. It is not medical advice. Dietary preferences you set stay on your phone unless you use AI Insights, as described in section 4.</p>
+
+<h2>9. Changes</h2>
+<p>We will update this page when the App's data practices change and show the new date at the top.</p>
 
 <h2>10. Contact</h2>
-<p>If you have questions about this privacy policy, please contact us at:</p>
-<p><strong>Email:</strong> <a href="mailto:digiklabs@gmail.com">digiklabs@gmail.com</a></p>
-<p><strong>Developer:</strong> Digik Labs</p>
+<p>Email: <a href="mailto:digiklabs@gmail.com">digiklabs@gmail.com</a><br>Developer: Digik Labs</p>
 
 <div class="nav">
+  <a href="../../bitesafe/">BiteSafe</a>
   <a href="terms.html">Terms of Service</a>
   <a href="deletion.html">Data Deletion</a>
   <a href="https://play.google.com/store/apps/details?id=com.bitesafe.app">Google Play</a>
