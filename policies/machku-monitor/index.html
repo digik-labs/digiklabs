@@ -21,7 +21,7 @@
 </head>
 <body>
   <h1>Machku Monitor — Privacy Policy</h1>
-  <p class="meta">Effective Date: December 20, 2026 (updated for v1.6.0) · Developer: Digik Labs</p>
+  <p class="meta">Effective Date: December 20, 2026 (updated for v1.6.1) · Developer: Digik Labs</p>
 
   <h2>1. Overview & 100% Local-First Guarantee</h2>
   <p>Machku Monitor ("we", "our", or "the App") turns a spare Android phone into a local-first AI baby cry monitor and nursery audio station. All audio capture, 250 Hz AC/fan filtering, and Google YAMNet TensorFlow Lite cry classification execute <strong>100% locally on your device</strong>.</p>
@@ -32,7 +32,8 @@
     <li><strong>No Cloud Storage or Third-Party Uploads:</strong> We do not record, upload, or transmit your nursery audio to any cloud server or third party.</li>
     <li><strong>User-Configured Webhooks:</strong> If you optionally configure your own Home Assistant, WLED, Telegram Bot, or `ntfy.sh` URL in Settings, alert notifications are sent directly from your device to the endpoint you specified.</li>
     <li><strong>Pairing &amp; Local Access Protection:</strong> The Nursery device only streams audio and accepts commands from devices that hold its random pairing code (shown as a QR code on the Nursery device). You can reset the code at any time to disconnect every paired device.</li>
-    <li><strong>Optional Away-From-Home Alerts:</strong> Off by default. If you turn on "Away-from-home alerts" on the Nursery device, short alert messages (for example "Baby is crying (82%)" or "Baby is stirring", the Nursery phone model, and the active preset) are sent through the third-party <a href="https://ntfy.sh">ntfy.sh</a> push service on a randomly generated private channel so your paired Parent device can receive them over mobile data. No audio and no care-log data are ever included. ntfy.sh processes these messages under its own <a href="https://ntfy.sh/docs/privacy/">privacy policy</a> and keeps them only briefly. Turning the option off stops all such messages.</li>
+    <li><strong>Finding the Nursery Device Again:</strong> If a paired Parent device can no longer reach the Nursery device at its saved local address (for example after a router restart), it looks for it on the local network only: through local network discovery (mDNS), and with a short check sent to the router of the Wi-Fi it is on, to devices connected to a hotspot the Parent device hosts, and to addresses on the network where it last reached the Nursery device. Only the paired Nursery device can answer that check, using a secret it shared at pairing, and the pairing code is sent only after it has. Nothing is sent outside your local network.</li>
+    <li><strong>Optional Away-From-Home Alerts:</strong> Off by default. If you turn on "Away-from-home alerts" on the Nursery device, short alert messages (for example "Baby is crying (82%)", "Baby is stirring" or "Nursery phone battery low (15%)", the Nursery phone model, and the active preset) are sent through the third-party <a href="https://ntfy.sh">ntfy.sh</a> push service on a randomly generated private channel so your paired Parent device can receive them over mobile data. No audio and no care-log data are ever included. ntfy.sh processes these messages under its own <a href="https://ntfy.sh/docs/privacy/">privacy policy</a> and keeps them only briefly. Turning the option off stops all such messages.</li>
   </ul>
 
   <h2>3. Camera (QR Pairing Only)</h2>
