@@ -39,7 +39,7 @@
   <h2>What Machku keeps outside your phones</h2>
   <p>Digik Labs runs no servers of its own for Machku and has no user accounts. Data leaves your phones only if you turn on "Away-from-home alerts" on the Nursery phone:</p>
   <ul>
-    <li><strong>Encrypted internet link (Google Firebase):</strong> your household's latest status, the parent phones' presence and recent commands, all end-to-end encrypted, plus an opt-in request (a random household ID, the Nursery phone model and the app version) and its approval. Each new status replaces the previous one.</li>
+    <li><strong>Encrypted internet link (Google Firebase):</strong> your household's latest status and alert, the parent phones' presence, push tokens and recent commands, and, for Machku Plus households, the care log changes of the last 30 days, all end-to-end encrypted except the push tokens, plus an opt-in request (a random household ID, the Nursery phone model and the app version) and its approval. Each new status replaces the previous one.</li>
     <li><strong>Away alerts (ntfy.sh):</strong> short alert messages on a random private channel. ntfy.sh deletes them automatically within hours.</li>
   </ul>
 
@@ -47,11 +47,11 @@
   <ol>
     <li>On the Nursery phone, open "Pair a parent phone" and turn off <strong>Away-from-home alerts</strong>. Nothing more is sent from then on.</li>
     <li>Email <a href="mailto:digiklabs@gmail.com?subject=Delete%20Machku%20data">digiklabs@gmail.com</a> with the subject "Delete Machku data". Include the household ID shown on that screen if you have it, or else the Nursery phone model and roughly when you turned the alerts on.</li>
-    <li>We delete your household's Firebase data (status, presence, commands, opt-in request and approval) within 30 days and reply to confirm.</li>
+    <li>We delete your household's Firebase data (status, alert, presence, push tokens, commands, care log changes, opt-in request and approval) within 30 days and reply to confirm.</li>
   </ol>
 
   <h2>Data on your phones</h2>
-  <p>Settings, the care log and your Machku Plus status are stored only on your phones. Uninstalling Machku or clearing its storage deletes them. Machku Plus purchase records are kept by Google Play in your Google account.</p>
+  <p>Settings, the full care log and your Machku Plus status are stored on your phones (only the last 30 days of care log changes also pass through the encrypted internet link, above). Uninstalling Machku or clearing its storage deletes them. Machku Plus purchase records are kept by Google Play in your Google account.</p>
 
   <p>See also the <a href="index.html">privacy policy</a>.</p>
 </body>
