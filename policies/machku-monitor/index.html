@@ -21,7 +21,7 @@
 </head>
 <body>
   <h1>Machku Monitor — Privacy Policy</h1>
-  <p class="meta">Effective Date: December 20, 2026 (updated for v1.6.1) · Developer: Digik Labs</p>
+  <p class="meta">Effective Date: December 21, 2026 (updated for v1.7.0) · Developer: Digik Labs</p>
 
   <h2>1. Overview & 100% Local-First Guarantee</h2>
   <p>Machku Monitor ("we", "our", or "the App") turns a spare Android phone into a local-first AI baby cry monitor and nursery audio station. All audio capture, 250 Hz AC/fan filtering, and Google YAMNet TensorFlow Lite cry classification execute <strong>100% locally on your device</strong>.</p>
@@ -34,6 +34,7 @@
     <li><strong>Pairing &amp; Local Access Protection:</strong> The Nursery device only streams audio and accepts commands from devices that hold its random pairing code (shown as a QR code on the Nursery device). You can reset the code at any time to disconnect every paired device.</li>
     <li><strong>Finding the Nursery Device Again:</strong> If a paired Parent device can no longer reach the Nursery device at its saved local address (for example after a router restart), it looks for it on the local network only: through local network discovery (mDNS), and with a short check sent to the router of the Wi-Fi it is on, to devices connected to a hotspot the Parent device hosts, and to addresses on the network where it last reached the Nursery device. Only the paired Nursery device can answer that check, using a secret it shared at pairing, and the pairing code is sent only after it has. Nothing is sent outside your local network.</li>
     <li><strong>Optional Away-From-Home Alerts:</strong> Off by default. If you turn on "Away-from-home alerts" on the Nursery device, short alert messages (for example "Baby is crying (82%)", "Baby is stirring" or "Nursery phone battery low (15%)", the Nursery phone model, and the active preset) are sent through the third-party <a href="https://ntfy.sh">ntfy.sh</a> push service on a randomly generated private channel so your paired Parent device can receive them over mobile data. No audio and no care-log data are ever included. ntfy.sh processes these messages under its own <a href="https://ntfy.sh/docs/privacy/">privacy policy</a> and keeps them only briefly. Turning the option off stops all such messages.</li>
+    <li><strong>Optional Internet Link (End-to-End Encrypted):</strong> Part of "Away-from-home alerts", and only for households we have enabled (it starts with a small group of testers). When the paired phones cannot reach each other on the local network, the Nursery device's status (whether monitoring is on, quiet or crying, sound level and cry score, the active preset, battery level and the Nursery phone model) and the Parent device's commands (start or stop monitoring, change preset, pause alerts, soothing sounds) are passed through Google Firebase Realtime Database (servers in Singapore). They are encrypted on the phones with AES-256-GCM, using a key derived from the secret the phones shared at pairing, which never leaves the phones: neither Google nor Digik Labs can read them. Firebase can see only a random household ID, an anonymous Firebase account ID created by Firebase Authentication, timestamps and the network connection itself (such as the IP address). To join, the Nursery device sends an unencrypted request with its household ID, phone model and app version so that we can approve it. No audio and no care-log data are ever sent. Each status replaces the previous one; a phone's presence entry is removed when it disconnects; you can ask us to delete a household's data at any time. Firebase processes this data under Google's <a href="https://firebase.google.com/support/privacy">Firebase privacy and security terms</a>. Firebase App Check uses Google Play Integrity to confirm that requests come from the genuine app.</li>
   </ul>
 
   <h2>3. Camera (QR Pairing Only)</h2>
@@ -42,13 +43,19 @@
     <li><strong>Processed on the Phone, Never Saved:</strong> The QR code is read by Google's code scanner (part of Google Play services, covered by Google's <a href="https://policies.google.com/privacy">privacy policy</a>) or, if that is unavailable, by Machku's built-in scanner, which asks for camera permission the first time. Camera images are processed on the phone, are not stored, and are never sent to Digik Labs or anyone else.</li>
   </ul>
 
-  <h2>4. Local Storage & Retention</h2>
+  <h2>4. Purchases (Machku Plus)</h2>
+  <ul>
+    <li><strong>Handled by Google Play:</strong> Machku Plus is a one-time purchase made through Google Play Billing. Payment details are handled by Google under its <a href="https://policies.google.com/privacy">privacy policy</a>; Digik Labs never receives them.</li>
+    <li><strong>Checked on the Phone:</strong> The app checks Google Play's signed purchase record on the phone. A Parent device that owns Machku Plus tells its paired Nursery device so (over the local network or the encrypted internet link), so the household can use Plus features. No account or sign-in is needed.</li>
+  </ul>
+
+  <h2>5. Local Storage & Retention</h2>
   <p>Device role preferences, theme settings, and optional baby care log entries are stored locally on your device (`SharedPreferences` and app-private storage). Uninstalling the app or clearing app storage permanently deletes all local data.</p>
 
-  <h2>5. No Ads & No Tracking</h2>
-  <p>Machku Monitor contains zero advertising SDKs, zero analytics trackers, and never sells or shares personal data.</p>
+  <h2>6. No Ads & No Tracking</h2>
+  <p>Machku Monitor contains zero advertising SDKs and zero analytics trackers (Firebase is used only for the encrypted internet link, without Firebase Analytics), and never sells or shares personal data.</p>
 
-  <h2>6. Contact Us</h2>
+  <h2>7. Contact Us</h2>
   <p>If you have any questions about this Privacy Policy, please contact Digik Labs at <a href="mailto:digiklabs@gmail.com">digiklabs@gmail.com</a>.</p>
 </body>
 </html>
